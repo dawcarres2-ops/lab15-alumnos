@@ -5,7 +5,7 @@ interface Alumno { id: number; nombre: string; carrera: string; }
   selector: 'app-root',
   standalone: true,
   template: `
-    <main><h1>Listado de alumnos</h1>
+    <main><h1>Listado de alumnos – versión 2</h1>
       <p>{{ estado() }}</p>
       <table><thead><tr><th>ID</th><th>Nombre</th>
         <th>Carrera</th></tr></thead><tbody>
